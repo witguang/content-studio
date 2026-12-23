@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>内容工作台 · witguang</title>
+    <meta name="description" content="witguang 个人网站的内容工作台：在浏览器里增删改文章和想法，提交到 GitHub，等着自动部署。" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#f6f4ef" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="dot"></span>
+        <strong>内容工作台</strong>
+        <span class="muted small">witguang.com</span>
+      </div>
+      <div class="chips" id="chips"></div>
+      <div class="topbar-actions">
+        <button class="btn ghost" data-action="theme" title="切换主题">◐</button>
+        <button class="btn" data-action="reload">刷新</button>
+        <button class="btn primary" data-action="settings">设置</button>
+      </div>
+    </header>
+
+    <div class="shell">
+      <nav class="nav" id="nav"></nav>
+      <main id="main">
+        <p class="muted">载入中…</p>
+      </main>
+    </div>
+
+    <div class="overlay" id="overlay" hidden></div>
+    <div class="modal" id="modal" hidden></div>
+    <div class="toasts" id="toasts"></div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

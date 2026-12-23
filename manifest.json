@@ -1,0 +1,11 @@
+{
+  "name": "内容工作台",
+  "short_name": "工作台",
+  "description": "witguang 个人网站的浏览器版内容工作台",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#f6f4ef",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
